@@ -1,0 +1,4 @@
+2026-05-22 10:30:43 | [REGISTERED] domain=google.kz owner=admin@google.kz extra={'dns': ['nic1.google.com', 'nic2.google.com']}
+2026-05-22 10:30:43 | [DNS_UPDATED] domain=google.kz owner=admin@google.kz extra={'new_dns': ['nic3.google.com', 'nic4.google.com']}
+2026-05-22 10:30:43 | [DELETED] domain=google.kz owner=admin@google.kz
+2026-05-22 10:30:43 | [REGISTERED] domain=example.kz owner=owner@example.kz extra={'dns': ['ns1.example.kz']}
